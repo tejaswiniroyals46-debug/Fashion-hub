@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Fashion Hub</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+Fashion Hub
+</div>
+
+<input type="text"
+id="searchInput"
+placeholder="Search products..."
+onkeyup="searchProducts()">
+
+<div class="icons">
+
+<span onclick="toggleDarkMode()">
+🌙
+</span>
+
+<span>
+❤️ <span id="wishlist-count">0</span>
+</span>
+
+<span>
+🛒 <span id="cart-count">0</span>
+</span>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="overlay">
+
+<h1>
+Women's Fashion Collection
+</h1>
+
+<p>
+Flipkart & Myntra style website
+</p>
+
+<button onclick="scrollProducts()">
+Shop Now
+</button>
+
+</div>
+
+</section>
+
+<!-- CATEGORIES -->
+
+<section class="categories">
+
+<div onclick="filterProducts('All')">
+All
+</div>
+
+<div onclick="filterProducts('Sarees')">
+Sarees
+</div>
+
+<div onclick="filterProducts('Kurtis')">
+Kurtis
+</div>
+
+<div onclick="filterProducts('Tops')">
+Tops
+</div>
+
+<div onclick="filterProducts('Handbags')">
+Handbags
+</div>
+
+<div onclick="filterProducts('Jewellery')">
+Jewellery
+</div>
+
+</section>
+
+<!-- PRODUCTS -->
+
+<section class="products-section"
+id="productsSection">
+
+<h2>
+Trending Products
+</h2>
+
+<div class="products"
+id="products">
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>
+Fashion Hub
+</h3>
+
+<p>
+Contact:
+fashionhub@gmail.com
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

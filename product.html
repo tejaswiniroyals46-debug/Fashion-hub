@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>
+Product Details
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="product-page">
+
+<img id="image">
+
+<div class="details">
+
+<h1 id="name"></h1>
+
+<h2 id="price"></h2>
+
+<p id="rating"></p>
+
+<p>
+Premium women's fashion product.
+Stylish and trending collection.
+</p>
+
+<br>
+
+<button class="buy-btn"
+onclick="payment()">
+
+Buy Now
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+let product =
+JSON.parse(
+localStorage.getItem(
+"selectedProduct"
+)
+);
+
+document.getElementById("image").src =
+product.image;
+
+document.getElementById("name").innerText =
+product.name;
+
+document.getElementById("price").innerText =
+product.price;
+
+document.getElementById("rating").innerText =
+product.rating;
+
+function payment(){
+
+alert(
+"Demo Payment Successful"
+);
+
+}
+
+</script>
+
+</body>
+</html>
